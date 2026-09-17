@@ -1,7 +1,3 @@
-Common issues and solutions when operating AlphaDrive.
-
----
-
 ## Common Issues & Solutions
 
 ### 1. Port Conflict (`bind: address already in use`)
