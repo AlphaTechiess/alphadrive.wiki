@@ -1,5 +1,3 @@
-﻿# AlphaDrive Documentation
-
 Welcome to the comprehensive AlphaDrive documentation. This documentation covers everything from initial server provisioning to advanced reverse proxy setups, REST API integration, security architecture, and disaster recovery.
 
 ---
