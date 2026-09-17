@@ -1,5 +1,3 @@
-# Backup & Disaster Recovery Guide
-
 AlphaDrive stores all data within a single directory tree specified by `ALPHADRIVE_DATA_DIR` (default: `/var/lib/alphadrive/data`):
 
 - `alphadrive.db`, `alphadrive.db-wal`, `alphadrive.db-shm`: SQLite database containing accounts, metadata, sessions, and share grants.
