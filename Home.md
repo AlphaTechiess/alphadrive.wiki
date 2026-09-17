@@ -7,9 +7,9 @@ Welcome to the comprehensive AlphaDrive documentation. This documentation covers
 ## Documentation Index
 
 ### 1. Getting Started & Installation
-- **[Getting Started](GETTING_STARTED.md)** Hardware requirements, operating system support, and first-time setup wizard.
-- **[Installation Guide](INSTALLATION.md)** One-line automated VPS installer, headless script options, manual binary installation, and building from source.
-- **[Installer Deep-Dive](INSTALLER.md)** Detailed specification and operational mechanics of the `install.sh` deployment script.
+- **[Getting Started](https://github.com/AlphaTechiess/alphadrive/wiki/Getting-Started-with-AlphaDrive)** Hardware requirements, operating system support, and first-time setup wizard.
+- **[Installation Guide](https://github.com/AlphaTechiess/alphadrive/wiki/AlphaDrive-Installation-Guide)** One-line automated VPS installer, headless script options, manual binary installation, and building from source.
+- **[Installer Deep-Dive](https://github.com/AlphaTechiess/alphadrive/wiki/AlphaDrive-One%E2%80%90Line-Installer-&-Deployment-Guide)** Detailed specification and operational mechanics of the `install.sh` deployment script.
 
 ### 2. Configuration & Networking
 - **[Configuration Reference](https://github.com/AlphaTechiess/alphadrive/wiki/AlphaDrive-Configuration-Reference)** Environment variables, ports, directory paths, and runtime settings.
