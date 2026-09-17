@@ -2,7 +2,7 @@ AlphaDrive provides a clean, JSON-based REST API for programmatic access, client
 
 ---
 
-# ðŸ”‘ Authentication & Headers
+# Authentication & Headers
 
 - **Session Cookie**: `alphadrive_session=<token>` (HTTP-only, SameSite=Lax).
 - **CSRF Header**: For state-changing requests (`POST`, `DELETE`, `PUT`), include:
