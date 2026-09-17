@@ -55,7 +55,7 @@ When AlphaDrive runs on a clean database, it starts in **Setup Mode**.
 
 ---
 
-##­ Navigating the Dashboard
+## Navigating the Dashboard
 
 - **My Drive**: Your root storage folder. Upload files, create folders, navigate breadcrumbs, select items, and manage links.
 - **Trash**: Deleted items are staged in the Trash. Items can be restored to their original location or permanently deleted.
