@@ -15,7 +15,7 @@ AlphaDrive is configured using environment variables, command-line flags, or an 
 
 ---
 
-## ðŸ“ Directory Structure Layout
+## Directory Structure Layout
 
 When AlphaDrive runs, it maintains the following sandboxed directory hierarchy:
 
