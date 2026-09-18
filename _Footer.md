@@ -12,7 +12,7 @@
     ·
     <a href="https://github.com/AlphaTechiess/alphadrive/releases">Releases</a>
     ·
-    <a href="https://rzp.io/rzp/alphadrive">Contribute</a>
+    <a href="https://pages.razorpay.com/alphatechies">Contribute</a>
     ·
     <a href="https://github.com/AlphaTechiess/alphadrive/blob/main/LICENSE">MIT License</a>
   </p>
